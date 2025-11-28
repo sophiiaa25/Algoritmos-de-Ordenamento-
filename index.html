@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos de Ordenação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Algoritmos de Ordenação</h1>
+        
+        <div class="input-section">
+            <label for="numbers">Digite os números (separados por vírgula):</label>
+            <input type="text" id="numbers" placeholder="Ex: 8,0,1,9,2">
+            <div class="buttons">
+                <button id="bubbleSortBtn">Executar Bubble Sort</button>
+                <button id="selectionSortBtn">Executar Selection Sort</button>
+                <button id="insertionSortBtn">Executar Insertion Sort</button>
+                <button id="mergeSortBtn">Executar Merge Sort</button>
+            </div>
+        </div>
+        
+        <div class="results">
+            <div class="result-item">
+                <h3>Lista Original:</h3>
+                <div id="originalList" class="list-display"></div>
+            </div>
+            <div class="result-item">
+                <h3>Resultado Ordenado:</h3>
+                <div id="sortedList" class="list-display"></div>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h2>Informações sobre os Algoritmos</h2>
+            <div class="algorithm-info">
+                <h3>Bubble Sort</h3>
+                <p>Compara elementos adjacentes e os troca se estiverem na ordem errada. Repete esse processo até que a lista esteja ordenada.</p>
+                
+                <h3>Selection Sort</h3>
+                <p>Encontra o menor elemento e o coloca na primeira posição, depois o segundo menor na segunda posição, e assim por diante.</p>
+                
+                <h3>Insertion Sort</h3>
+                <p>Constrói a lista ordenada um item de cada vez, inserindo cada elemento na posição correta em relação aos já ordenados.</p>
+                
+                <h3>Merge Sort</h3>
+                <p>Divide a lista em metades, ordena cada metade recursivamente e depois combina as metades ordenadas.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
